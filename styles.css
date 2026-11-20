@@ -200,3 +200,84 @@
   text-align: center;
   opacity: 0.9;
 }
+
+/* SC26 BoF talk: a strip of starting facts over a grid of policy areas. */
+.reveal .lede {
+  display: block;
+  font-size: 0.62em;
+  color: #d9c7ea;
+  margin: 0 0 0.6em;
+}
+.reveal .facts {
+  display: flex;
+  gap: 0.4em;
+  font-size: 0.46em;
+  line-height: 1.3;
+  margin-bottom: 0.8em;
+}
+.reveal .facts > div {
+  flex: 1;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 3px;
+  padding: 0.35em 0.5em;
+}
+.reveal .areas {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.35em;
+  font-size: 0.5em;
+  line-height: 1.3;
+}
+.reveal .area {
+  background: rgba(164, 51, 255, 0.16);
+  border-left: 4px solid var(--ucl-light-purple);
+  border-radius: 3px;
+  padding: 0.45em 0.6em;
+}
+.reveal .area p, .reveal .facts p, .reveal .pr-stats p { margin: 0; }
+.reveal .area strong { display: block; margin-bottom: 0.2em; font-size: 1.05em; }
+.reveal .area.meta { background: transparent; border-left-color: var(--code-green); color: #d9c7ea; }
+.reveal .area.meta strong { color: var(--code-green); }
+
+/* SC26 BoF talk: the policy pull request, zoomed out into thin columns. */
+.reveal section.pr h1 { font-size: 1.6em; margin-bottom: 0.25em; }
+.reveal .pr-columns p { display: flex; gap: 8px; justify-content: space-between; margin: 0; }
+.reveal .pr-columns img {
+  height: 395px; width: auto; margin: 0;
+  max-width: none; max-height: none; border: 0; box-shadow: none;
+}
+.reveal .pr-process {
+  display: flex; align-items: center; gap: 0.5em;
+  font-size: 0.42em; color: var(--ucl-light-purple); margin: 0.7em 0 0.5em;
+}
+.reveal .pr-process .step {
+  color: var(--ucl-white);
+  border: 1px solid rgba(164, 51, 255, 0.8);
+  border-radius: 3px;
+  padding: 0.2em 0.5em;
+}
+.reveal .pr-stats { display: flex; gap: 0.5em; font-size: 0.42em; }
+.reveal .pr-stats > div {
+  flex: 1;
+  background: rgba(164, 51, 255, 0.16);
+  border-left: 4px solid var(--code-green);
+  padding: 0.3em 0.6em;
+  color: #d9c7ea;
+}
+.reveal .pr-stats strong { display: block; color: var(--code-green); font-size: 1.6em; line-height: 1.1; }
+
+/* SC26 BoF talk: two views of AI use in a team, set against each other. */
+.reveal section.views .lede { margin: 0; }
+.reveal section.views .columns { display: flex; font-size: 0.6em; line-height: 1.35; align-items: stretch; }
+.reveal section.views .view {
+  box-sizing: border-box;
+  background: rgba(164, 51, 255, 0.16);
+  border-radius: 4px;
+  padding: 0.6em 0.8em;
+}
+.reveal section.views .view-title { display: block; color: var(--ucl-white); font-weight: 700; font-size: 1.15em; margin-bottom: 0.35em; }
+.reveal section.views .view p { margin: 0.25em 0; }
+.reveal section.views .vs {
+  align-self: center; text-align: center;
+  color: var(--ucl-light-purple); font-weight: 700; font-size: 1.3em;
+}

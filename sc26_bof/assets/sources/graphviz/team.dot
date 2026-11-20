@@ -1,0 +1,14 @@
+// How a project team settles its AI use (ARC policy area five, statements 13-15).
+digraph team {
+    graph [bgcolor="#3c1657", rankdir="LR", nodesep="0.4", ranksep="0.45", pad="0.2"];
+    node  [shape="box", style="rounded", color="#a433ff", penwidth="3", fontcolor="#f5f5f5",
+           fontname="Helvetica", fontsize="22", margin="0.25,0.15"];
+    edge  [color="#a433ff", penwidth="3", arrowsize="1"];
+
+    consensus [label=<The team <b>seeks consensus</b><br/>on AI use, model and harness>];
+    lead [label=<If there's no consensus,<br/>the <b>project lead decides</b>>];
+    revisit [label=<The team <b>revisits</b> as tools<br/>mature, sharing what works>];
+
+    consensus -> lead -> revisit;
+    revisit -> consensus [constraint="false", style="dashed", color="#9c88ad"];
+}

@@ -1,0 +1,145 @@
+---
+author: "James Hetherington"
+date: 2026-11-19
+format: revealjs
+title: "Policy development as grief management: experiences from UCL ARC"
+subtitle: "SC26 BoF: AI-assisted programming in HPC"
+---
+
+# A university's dilemma
+
+{{< image-credit src="assets/stored/dilemma.png" alt="Cartoon: an AI train leaves a university's station; some academics run to board, others hold placards asking about copyright, energy and values" width="60%" credit="Generated with ChatGPT image generation, OpenAI (November 2026)" >}}
+
+::: {.notes}
+We can't be left behind: our researchers are already using AI, with or without the institution.
+
+But many in our communities are sceptical, and not without reason: copyright and provenance, energy and environment, labour, and whose values are built into these systems.
+:::
+
+# Values alignment is speed
+
+{{< image-credit src="assets/generated/values.svg" alt="Two roads from AI for research: FAIR, open, auditable models lead to values-aligned AI, community consent and fast adaptation; opaque, unaccountable AI leads to distrust, opposition and being left behind" width="100%" >}}
+
+::: {.notes}
+The weight of opposition in our own communities will slow adaptation. Values-aligned AI is not a brake: it's what wins the consent that lets us move fast.
+:::
+
+# Writing the UCL ARC policy {.policy}
+
+[We started from facts that enthusiasts and sceptics could both sign up to:]{.lede}
+
+::: {.facts}
+::: {}
+AI-assisted development **may help**, at least in some fields
+:::
+::: {}
+Used unwisely, it **risks the epistemic grounding** of research
+:::
+::: {}
+It will be part of research **for years to come**
+:::
+::: {}
+Colleagues with **reservations** must be respected alongside adopters
+:::
+:::
+
+::: {.areas}
+::: {.area}
+**1 · Trusted code**
+The engineer is accountable. Quality standards apply. No comprehension debt.
+:::
+::: {.area}
+**2 · Exploration**
+Everyone is encouraged to get hands-on and form views from evidence.
+:::
+::: {.area}
+**3 · FAIR & open**
+Prefer open, local models; make AI use attributable and auditable.
+:::
+::: {.area}
+**4 · Choice of tools**
+Individuals choose their own tools, including no AI at all.
+:::
+::: {.area}
+**5 · Team projects**
+Teams agree AI use at the project level.
+:::
+::: {.area}
+**6 · Teaching**
+Students learn to program both with and without AI.
+:::
+::: {.area}
+**7 · Security**
+Sandbox agents; humans review safety-critical code.
+:::
+::: {.area .meta}
+**20 statements, 7 areas**
+Hetherington, Tamuri & Cooper (2026)\
+[doi:10.5522/04/34070631](https://doi.org/10.5522/04/34070631)
+:::
+:::
+
+# Iterating in the open {.pr}
+
+::: {.pr-columns role="img" aria-label="The whole policy pull request conversation, zoomed out and split into ten columns"}
+![](assets/stored/pr/col0.png){alt=""}![](assets/stored/pr/col1.png){alt=""}![](assets/stored/pr/col2.png){alt=""}![](assets/stored/pr/col3.png){alt=""}![](assets/stored/pr/col4.png){alt=""}![](assets/stored/pr/col5.png){alt=""}![](assets/stored/pr/col6.png){alt=""}![](assets/stored/pr/col7.png){alt=""}![](assets/stored/pr/col8.png){alt=""}![](assets/stored/pr/col9.png){alt=""}
+:::
+
+[[Word draft]{.step} → [Senior leadership]{.step} → [Senior staff]{.step} → [Pull request open to **everyone**, launched at an all-staff forum]{.step}]{.pr-process}
+
+::: {.pr-stats}
+::: {}
+**4 months**
+June–Oct 2026
+:::
+::: {}
+**19**
+colleagues
+:::
+::: {}
+**139**
+line comments
+:::
+::: {}
+**89**
+reviews
+:::
+::: {}
+**23**
+revisions
+:::
+:::
+
+# One team, different views {.views}
+
+[The hardest part to agree]{.lede}
+
+:::: {.columns}
+::: {.column .view width="45%"}
+[“My tools, my choice”]{.view-title}
+
+Individuals choose their model, harness and hardware, or no AI at all.
+
+Each person stays responsible for their own output.
+:::
+::: {.column .vs width="10%"}
+vs
+:::
+::: {.column .view width="45%"}
+[“Our codebase”]{.view-title}
+
+A project has one codebase and one set of standards.
+
+People who don't use AI still review AI-written code.
+:::
+::::
+
+{{< image-credit src="assets/generated/team.svg" alt="The team seeks consensus on AI use, model and harness; if there's no consensus, the project lead decides; the team revisits as tools mature, sharing what works" width="95%" >}}
+
+::: {.piece}
+Policy Area Five, statements 13–15
+:::
+
+# References {.smaller}
+
+- Hetherington, Tamuri & Cooper (2026). *AI-Assisted Software Development Policy for UCL Advanced Research Computing*. UCL ARC. [doi:10.5522/04/34070631](https://doi.org/10.5522/04/34070631)
