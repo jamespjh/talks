@@ -1,0 +1,144 @@
+/* Turing-style look for this talk, in CSS only: black and white, Helvetica-family
+   type, a stacked text wordmark and the Institute's accent colours.
+   Loaded after the site-wide styles.css, so it overrides its UCL palette and logo. */
+:root,
+.reveal-viewport {
+  --turing-black: #000000;
+  --turing-ink: #1c1c1c;
+  --turing-grey: #808080;
+  --turing-white: #ffffff;
+  --turing-yellow: #ffff00;
+  --turing-teal: #2ad2c9;
+  --turing-cyan: #75fafe;
+  --turing-pink: #ff007d;
+
+  --r-main-font: "Neue Haas Unica Pro", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --r-heading-font: "Neue Haas Unica Pro", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --r-background-color: var(--turing-white);
+}
+
+.reveal {
+  --r-main-color: var(--turing-black);
+  --r-heading-color: var(--turing-black);
+  --r-link-color: var(--turing-pink);
+  --r-link-color-hover: var(--turing-black);
+}
+
+.reveal h1,
+.reveal h2,
+.reveal h3 {
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  text-transform: none;
+  text-align: left;
+}
+
+.reveal .slides section:not(.quarto-title-block) > h1:first-child,
+.reveal .slides section:not(.quarto-title-block) > h2:first-child {
+  border-left: 0.25em solid var(--turing-pink);
+  padding-left: 0.4em;
+}
+
+.reveal .controls {
+  color: var(--turing-black);
+}
+
+/* Undo the site-wide purple burger icon. */
+.reveal .slide-menu-button .fas::before,
+.reveal .slide-menu-button .fa::before {
+  filter: invert(1);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 448 512'%3E%3Cpath fill='white' d='M0 96C0 78 14 64 32 64h384c18 0 32 14 32 32s-14 32-32 32H32C14 128 0 114 0 96zm0 160c0-18 14-32 32-32h384c18 0 32 14 32 32s-14 32-32 32H32c-18 0-32-14-32-32zm448 160c0 18-14 32-32 32H32c-18 0-32-14-32-32s14-32 32-32h384c18 0 32 14 32 32z'/%3E%3C/svg%3E") !important;
+}
+
+/* Replace the site-wide UCL logo with a stacked text wordmark. */
+.reveal-viewport::after {
+  content: "The\A Alan Turing\A Institute";
+  white-space: pre;
+  background-image: none;
+  width: auto;
+  height: auto;
+  right: 18px;
+  bottom: 14px;
+  font-family: var(--r-heading-font);
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 1.0;
+  letter-spacing: -0.02em;
+  color: var(--turing-black);
+  opacity: 1;
+}
+
+.reveal .slide-number {
+  color: var(--turing-grey);
+  background: none;
+}
+
+.reveal .image-credit {
+  color: var(--turing-grey);
+}
+
+.reveal .badge {
+  border-color: var(--turing-black);
+}
+
+/* Title slide: black panel cut by a diagonal, as on turing.ac.uk. */
+.reveal .slides section.quarto-title-block {
+  text-align: left;
+}
+
+.reveal-viewport:has(section.quarto-title-block.present) {
+  background: linear-gradient(105deg, var(--turing-white) 0 30%, var(--turing-black) 30% 100%);
+}
+
+.reveal .slides section.quarto-title-block {
+  padding-left: 30%;
+  box-sizing: border-box;
+}
+
+.reveal .slides section.quarto-title-block h1.title {
+  color: var(--turing-white);
+  font-size: 1.35em;
+  line-height: 1.15;
+  border: none;
+  padding: 0;
+}
+
+.reveal .slides section.quarto-title-block .subtitle,
+.reveal .slides section.quarto-title-block .quarto-title-author-name,
+.reveal .slides section.quarto-title-block .date {
+  color: var(--turing-white);
+}
+
+.reveal .slides section.quarto-title-block .quarto-title-author-name {
+  margin-top: 1.2em;
+  border-top: 4px solid var(--turing-yellow);
+  padding-top: 0.5em;
+  display: inline-block;
+}
+
+.reveal .slides section.quarto-title-block .date {
+  color: var(--turing-teal);
+  font-size: 0.7em;
+}
+
+/* On the title slide the wordmark sits large on the white side, top left. */
+.reveal-viewport:has(section.quarto-title-block.present)::after {
+  left: 40px;
+  top: 36px;
+  right: auto;
+  bottom: auto;
+  font-size: 48px;
+}
+
+.reveal .slides section.quarto-title-block .quarto-title-authors {
+  justify-content: flex-start;
+  text-align: left;
+}
+
+.reveal .slides section.quarto-title-block .quarto-title-author {
+  padding-left: 0;
+}
+
+.reveal .slides section.quarto-title-block .date {
+  text-align: left;
+}

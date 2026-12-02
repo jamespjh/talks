@@ -1,0 +1,12 @@
+---
+author: "James Hetherington"
+date: 2026-12-04
+date-format: "dddd D MMMM YYYY"
+title: "The role of the Alan Turing Institute in the path to resilient sovereign artificial intelligence for the UK"
+format:
+  revealjs:
+    theme: white
+    css: turing.css
+    mermaid:
+      theme: neutral
+---
