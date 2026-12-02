@@ -135,7 +135,7 @@ And we keep domestic training expertise and fallback options, which links to the
 </div>
 ```
 
-[Reported GPU-hours ÷ 3.92M. Only Apertus ran on GH200; other rows are raw allocation equivalents, not performance-adjusted. Final runs only: excludes experiments and failed runs.]{.chart-note}
+[GPU-hours converted at dense BF16 peak. All four ran on Hopper GPUs (GH200, H100, H800: 989 TFLOP/s each), so the factor is 1. Achieved utilisation differs, and DeepSeek-V3 trained mostly in FP8. Final runs only: excludes experiments and failed runs.]{.chart-note}
 :::
 :::
 ::: {}
@@ -146,18 +146,25 @@ And we keep domestic training expertise and fallback options, which links to the
 :::
 :::
 
-[1 nominal Isambard-month = 5,448 GH200 × 30 days. Sources: Bristol (Isambard-AI); Apertus arXiv:2509.14233; Llama 3.1 model card; DeepSeek-V3 arXiv:2412.19437; Olmo 3 arXiv:2512.13961]{.source}
+[1 Isambard-month = 5,448 GH200 × 30 days at dense BF16 peak. Sources: Bristol (Isambard-AI); Apertus arXiv:2509.14233; Llama 3.1 model card; DeepSeek-V3 arXiv:2412.19437; Olmo 3 arXiv:2512.13961]{.source}
 
 ::: {.notes}
 Figures, with sources:
 
 - Isambard-AI: 5,448 GH200 across phases 1 and 2 (University of Bristol, "Lifting the lid on Isambard-AI"). One nominal Isambard-month = 5,448 x 720 h = 3,922,560 GH200 GPU-hours.
-- Apertus 70B: "around 6 million GPU hours" for the main run on GH200, noted by the authors as an underestimate; 15T tokens on 4,096 GPUs (Apertus technical report, arXiv:2509.14233; the engineering paper arXiv:2604.12973 says over 6 million GPU-hours over roughly three months). About 1.5 Isambard-months. The only like-for-like row.
+- Apertus 70B: "around 6 million GPU hours" for the main run on GH200, noted by the authors as an underestimate; 15T tokens on 4,096 GPUs (Apertus technical report, arXiv:2509.14233; the engineering paper arXiv:2604.12973 says over 6 million GPU-hours over roughly three months). About 1.5 Isambard-months, on the same chips as Isambard-AI.
 - Llama 3.1 405B: 30.84M H100 GPU-hours (Meta model card); 39.3M across the 8B, 70B and 405B. The card does not say whether post-training is included.
 - DeepSeek-V3: 2.788M H800 GPU-hours in total, of which 2.664M pre-training (arXiv:2412.19437, Table 1). Excludes prior research and ablations. H800 has reduced interconnect bandwidth.
 - Olmo 3 32B: derived, not stated: 512 H100 for 9.5 days plus 1,024 for 35 days, about 0.98M GPU-hours of pre-training (arXiv:2512.13961, section 2.4).
 
-Bookkeeping convention: one nominal Isambard-month is the whole machine for thirty days: 5,448 GH200 superchips times 720 hours, about 3.9 million GH200 GPU-hours. That is a nominal allocation, not useful throughput. Hours on other GPU types are not directly equivalent to GH200 hours, parameter count is not training cost, and a final training run is not the whole programme cost.
+The unit: one Isambard-month is the whole machine for thirty days, 5,448 GH200 x 720 hours, about 3.9 million GH200 GPU-hours, or about 1.4 x 10^25 FLOPs at dense BF16 peak. Hours on other accelerators convert at their dense BF16 peak relative to the GH200's Hopper GPU (989 TFLOP/s): A100 312 TFLOP/s, so about 0.32 of a GH200-hour; H100 and H800, 989, so exactly 1; B200, 2.25 PFLOP/s, so about 2.3. Rubin would be higher still, but I haven't verified its BF16 figure. That is what makes Ampere, Hopper, Blackwell and Rubin allocations comparable.
+
+What peak conversion does not capture:
+
+- Utilisation. A run achieves a fraction of peak, set by interconnect, memory, parallelism and software maturity. Apertus 70B's 6.74 x 10^24 FLOPs over about 6M GH200-hours implies about 32% of BF16 peak on the main run; lower once overheads are counted. Plan national runs at 20-30%, not the optimistic 40%.
+- Interconnect. The H800 matches the H100's arithmetic but has cut-down NVLink, so the same hours were harder to use well.
+- Precision. DeepSeek-V3 trained mostly in FP8, which runs at twice the BF16 rate on Hopper, so its 0.71 Isambard-months is a fair hardware allocation but understates its arithmetic in BF16 terms.
+- Scope. Parameter count is not training cost, and a final training run is not the whole programme cost.
 
 The point of the slide: be honest about scale. A capability-building run fits within a fraction of a national machine. A broadly competitive base model is a multi-month, whole-machine commitment before counting experiments, failed runs, data preparation, evaluation and post-training. So secure compute and delivery commitments before promising outcomes.
 :::
