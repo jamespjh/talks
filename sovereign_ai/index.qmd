@@ -296,6 +296,8 @@ A sovereign LLM does not make the whole workflow sovereign: tools, data, compute
 - Test **complete systems**: tools, data, permissions and fallback arrangements
 - Monitor through deployment; reassess as models and dependencies change
 
+[Run the Institute itself in modern AI-enabled ways, with secure workflows and measurable improvements.]{.bottom-line}
+
 ::: {.notes}
 Stockwell's M3, the secure model-adoption framework, matches use cases to the right level of sovereign control, openness, assurance and resilience. I want to make it operational and increasingly computable.
 
@@ -306,7 +308,7 @@ This connects to E1, lifecycle and agentic assurance. Safety is substantially di
 Where the Turing both develops and evaluates systems, we need real separation and independent challenge between those teams, not independence claimed by default.
 :::
 
-# Deliver through a national partnership
+# Deliver through partnership
 
 ::: {.matrix}
 
@@ -319,7 +321,7 @@ Where the Turing both develops and evaluates systems, we need real separation an
 
 :::
 
-[Run the Institute itself in modern AI-enabled ways, with secure workflows and measurable improvements.]{.bottom-line}
+
 
 ::: {.notes}
 Build, buy, partner, made explicit. The Turing builds selected shared assets and the integration capability. It buys or accesses commodity services. It partners for domain ownership, research, compute and international model development.
