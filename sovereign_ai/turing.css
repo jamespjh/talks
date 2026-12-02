@@ -445,59 +445,6 @@
 .reveal .tag.partner { background: var(--turing-teal); color: var(--turing-black); }
 .reveal .tag.buy { background: var(--turing-yellow); color: var(--turing-black); }
 
-/* Slide 10: timeline and scorecard */
-.reveal .timeline {
-  display: flex;
-  gap: 0.6em;
-  border-top: 0.3em solid var(--turing-black);
-  padding-top: 0.6em;
-  position: relative;
-}
-.reveal .stage {
-  flex: 1;
-  position: relative;
-}
-.reveal .stage::before {
-  content: "";
-  position: absolute;
-  top: -1.05em;
-  left: 0;
-  width: 0.8em;
-  height: 0.8em;
-  border-radius: 50%;
-  background: var(--turing-pink);
-}
-.reveal .stage p { margin: 0.3em 0; line-height: 1.3; }
-.reveal .when {
-  display: block;
-  font-size: 1.15em;
-  font-weight: 700;
-}
-.reveal .scorecard {
-  margin-top: 1.4em;
-  background: var(--turing-black);
-  color: var(--turing-white);
-  padding: 0.6em 0.8em;
-}
-.reveal .scorecard p {
-  margin: 0;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4em;
-  align-items: center;
-}
-.reveal .score-label {
-  font-size: 0.65em;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  font-weight: 700;
-  color: var(--turing-yellow);
-  margin-right: 0.4em;
-}
-.reveal .score {
-  border: 2px solid var(--turing-teal);
-  padding: 0.15em 0.5em;
-}
 
 /* Slide 4: training-scale bar chart (one series, one colour; the Apertus row is
    picked out as the national academic effort on the same GH200 chips as Isambard-AI). */
