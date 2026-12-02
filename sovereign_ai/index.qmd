@@ -10,3 +10,342 @@ format:
     mermaid:
       theme: neutral
 ---
+
+# The Turing's role: turn sovereign AI ambition into national capability {.opening}
+
+::: {.pillars}
+::: {.pillar .p-eng}
+**Engineering capability**
+:::
+::: {.pillar .p-assets}
+**Shared assets**
+:::
+::: {.pillar .p-assure}
+**Assurance**
+:::
+:::
+
+- Endorse Stockwell's direction: **selective sovereignty**, **trusted partnerships**, **resilience through optionality**
+- Focus the Turing's resources on shared engineering capability, mission-specific assets and independent evaluation
+- Operate as a **national centre**: shared purpose, multidisciplinary teams, accountable delivery
+- Judge success by **operational outcomes**, and by who builds on our work
+
+[Starting point: S. Stockwell, *Delivering the UK's AI Future: A Sovereignty Roadmap for 2030*, CETaS, November 2026]{.source}
+
+::: {.notes}
+The argument in one line: the Turing should build the engineering capability, shared assets and assurance that turn sovereign AI investment into dependable national resilience.
+
+I agree with much of Sam Stockwell's roadmap, and I won't spend time restating it: selective sovereignty rather than sovereignty everywhere, trusted partnerships, and resilience through optionality. What I want to do is tune and extend it, and above all make choices, because limited resources cannot fund every capability equally.
+
+The Turing is a national, mission-led institute. Its work should combine research and engineering around shared outcomes, not operate as a collection of autonomous academic projects. So success is measured by operational outcomes and by who builds on our work, not only by what we publish.
+:::
+
+# A sovereign training effort has two distinct purposes
+
+::: {.duo}
+::: {.duo-col}
+[The weights]{.duo-head}
+
+**Assured access** to models that meet demanding operational requirements
+
+[Measured by]{.duo-label} performance on the missions that need them
+
+[Scale]{.duo-label} broadly competitive base models need much greater resources
+:::
+::: {.duo-col}
+[The knowhow]{.duo-head}
+
+**The ability** to train, adapt, evaluate and maintain models
+
+[Measured by]{.duo-label} capability retained, used and passed on
+
+[Scale]{.duo-label} smaller training programmes can build substantial capability
+:::
+:::
+
+[Different scales and different measures of success, but not mutually exclusive.]{.bottom-line}
+
+::: {.notes}
+"Sovereign training" is often discussed as one thing. It is two.
+
+First, useful weights: assured access to models good enough for demanding operational work. Second, national knowhow: the ability to train, adapt, evaluate and maintain models ourselves.
+
+They need different scales. Training at smaller scales, illustratively of the order of ten billion parameters rather than a hundred billion or more, can deliver real engineering learning. Those are illustrations, not thresholds.
+
+And usefulness is task-dependent. Not every useful sovereign model must be near the general-purpose frontier. The large-scale requirement is about broad competitiveness for demanding workloads, not every specialist application.
+:::
+
+# Collaborate on pre-training; concentrate UK effort on adaptation
+
+::: {.stack}
+::: {.uk-row}
+[UK-controlled]{.layer-label}
+
+::: {.uk-cell}
+Sensitive data
+:::
+::: {.uk-cell}
+Post-training
+:::
+::: {.uk-cell}
+Evaluation
+:::
+::: {.uk-cell}
+Deployment
+:::
+::: {.uk-cell .fallback}
+Domestic training expertise and credible fallbacks
+:::
+:::
+::: {.shared-row}
+[Proposed: a trusted international coalition]{.layer-label}
+
+**Competitive base-model pre-training**, with meaningful access to weights, training knowledge, provenance and governance
+:::
+:::
+
+- Pool the expensive, generic step with trusted partners; keep the sensitive, differentiating steps under UK control
+- Keep the ability to train at home, so partnership is a choice and not a dependency
+
+::: {.notes}
+This is a deliberate refinement of Stockwell's shared UK base-model mission, M1: separate the economics and governance of pre-training from the opportunities in UK-controlled post-training.
+
+Competitive pre-training is the most expensive and least differentiating step. Middle-power cooperation, possibly with European and Swiss partners, could share that cost. That is a proposal, not a commitment from any organisation or country.
+
+What the UK should insist on from any such coalition: meaningful access to the weights, the training knowledge, provenance records and a say in governance. What the UK should concentrate on at home: sensitive data, post-training, evaluation and deployment.
+
+On trust: partnerships and documented provenance improve assurance; they cannot certify that a model is conclusively unpoisoned. Prevention, evaluation and remediation all matter. Corrective machine unlearning is a research direction worth pursuing here, with real limits, not a solved route to a guaranteed clean model.
+
+And we keep domestic training expertise and fallback options, which links to the next two slides.
+:::
+
+# Match ambition to the real scale of training
+
+::: {.two-col left-width="58%" right-width="42%"}
+::: {}
+::: {.scale-chart}
+[Nominal Isambard-months of training compute]{.chart-title}
+
+```{=html}
+<div class="bars" role="img" aria-label="Bar chart of reported training compute in nominal Isambard-months: Olmo 3 32B about 0.25, DeepSeek-V3 0.71, Apertus 70B about 1.5, Llama 3.1 405B 7.9">
+  <div class="bar-row"><div class="bar-name">Olmo 3 32B<small>32B · H100 · pre-training, derived</small></div><div class="bar-track"><div class="bar" style="width:2.8%"></div><span class="bar-val">≈0.25</span></div></div>
+  <div class="bar-row"><div class="bar-name">DeepSeek-V3<small>671B MoE, 37B active · H800</small></div><div class="bar-track"><div class="bar" style="width:7.9%"></div><span class="bar-val">0.71</span></div></div>
+  <div class="bar-row like"><div class="bar-name">Apertus 70B<small>70B · GH200 · main run</small></div><div class="bar-track"><div class="bar" style="width:17%"></div><span class="bar-val">≈1.5</span></div></div>
+  <div class="bar-row"><div class="bar-name">Llama 3.1 405B<small>405B · H100</small></div><div class="bar-track"><div class="bar" style="width:87.3%"></div><span class="bar-val">7.9</span></div></div>
+</div>
+```
+
+[Reported GPU-hours ÷ 3.92M. Only Apertus ran on GH200; other rows are raw allocation equivalents, not performance-adjusted. Final runs only: excludes experiments and failed runs.]{.chart-note}
+:::
+:::
+::: {}
+- Compare selected efforts in **Isambard-months**, with explicit assumptions
+- Distinguish a **capability-building run** from a **competitive base-model programme**
+- Budget for experiments, failed runs, data preparation, evaluation and post-training
+- Secure compute access and delivery commitments **before** promising outcomes
+:::
+:::
+
+[1 nominal Isambard-month = 5,448 GH200 × 30 days. Sources: Bristol (Isambard-AI); Apertus arXiv:2509.14233; Llama 3.1 model card; DeepSeek-V3 arXiv:2412.19437; Olmo 3 arXiv:2512.13961]{.source}
+
+::: {.notes}
+Figures, with sources:
+
+- Isambard-AI: 5,448 GH200 across phases 1 and 2 (University of Bristol, "Lifting the lid on Isambard-AI"). One nominal Isambard-month = 5,448 x 720 h = 3,922,560 GH200 GPU-hours.
+- Apertus 70B: "around 6 million GPU hours" for the main run on GH200, noted by the authors as an underestimate; 15T tokens on 4,096 GPUs (Apertus technical report, arXiv:2509.14233; the engineering paper arXiv:2604.12973 says over 6 million GPU-hours over roughly three months). About 1.5 Isambard-months. The only like-for-like row.
+- Llama 3.1 405B: 30.84M H100 GPU-hours (Meta model card); 39.3M across the 8B, 70B and 405B. The card does not say whether post-training is included.
+- DeepSeek-V3: 2.788M H800 GPU-hours in total, of which 2.664M pre-training (arXiv:2412.19437, Table 1). Excludes prior research and ablations. H800 has reduced interconnect bandwidth.
+- Olmo 3 32B: derived, not stated: 512 H100 for 9.5 days plus 1,024 for 35 days, about 0.98M GPU-hours of pre-training (arXiv:2512.13961, section 2.4).
+
+Bookkeeping convention: one nominal Isambard-month is the whole machine for thirty days: 5,448 GH200 superchips times 720 hours, about 3.9 million GH200 GPU-hours. That is a nominal allocation, not useful throughput. Hours on other GPU types are not directly equivalent to GH200 hours, parameter count is not training cost, and a final training run is not the whole programme cost.
+
+The point of the slide: be honest about scale. A capability-building run fits within a fraction of a national machine. A broadly competitive base model is a multi-month, whole-machine commitment before counting experiments, failed runs, data preparation, evaluation and post-training. So secure compute and delivery commitments before promising outcomes.
+:::
+
+# Make engineering knowhow a durable national asset
+
+::: {.two-col left-width="58%" right-width="42%"}
+::: {}
+- Build multidisciplinary teams spanning **research, research engineering, infrastructure** and **domain expertise**
+- Capture reproducible pipelines, operational knowledge and reusable tooling
+- Develop **senior technical leaders**; spread capability through joint delivery and secondments
+- Reward reliable delivery, reuse and adoption alongside research advances
+:::
+::: {}
+::: {.cycle}
+::: {.cycle-step .c1}
+Build
+:::
+::: {.cycle-step .c2}
+Operate
+:::
+::: {.cycle-step .c3}
+Learn
+:::
+::: {.cycle-step .c4}
+Share
+:::
+:::
+:::
+:::
+
+::: {.notes}
+My institutional judgement, from many years building research engineering in a university: UK universities have incentivised research capability much more strongly than research engineering capability. That is not a criticism of their research strengths; it is a gap. A national centre should deliberately build that missing capability and spread it.
+
+Evidence that this is where the difficulty lies: at a SOFAIR meeting, Imanol Schlag described the Apertus effort as roughly "80% engineering" (personal communication, from his talk). The Apertus technical report is the published account: arxiv.org/abs/2604.12973.
+
+So the cycle: build systems, operate them for real, learn from operating them, and share what we learn through reusable pipelines, documentation, joint delivery and secondments. And reward that work in how we promote and recognise people, alongside research advances.
+:::
+
+# Build a UK post-training commons for resilience
+
+::: {.two-col left-width="55%" right-width="45%"}
+::: {}
+- Assemble mission-relevant **tasks, datasets, feedback** and **evaluation cases** with public and industry partners
+- Include **tool-use environments, simulators** and **verifiable tasks**, not only text
+- Establish provenance, access controls, stewardship and sustained maintenance
+- Let many teams and model families benefit from the same investment
+:::
+::: {}
+::: {.commons}
+::: {.commons-pool}
+[The commons]{.layer-label}
+
+::: {.chips}
+[Data]{.chip} [Tasks]{.chip} [Environments]{.chip} [Evaluations]{.chip}
+:::
+
+[Tiered access · protected evaluation sets]{.commons-note}
+:::
+::: {.commons-flow}
+:::
+::: {.chips .uses}
+[Mission model A]{.chip .use} [Specialist model]{.chip .use} [Partner's agent]{.chip .use} [Assurance tests]{.chip .use}
+:::
+:::
+:::
+:::
+
+::: {.notes}
+David Hall of Open Athena observed, at the same SOFAIR meeting, that there is no post-training commons. I take that as a motivating observation rather than a claim that nothing relevant exists anywhere, but the gap is real.
+
+Pre-training data is abundant and generic. What makes models useful for national missions is post-training material: real tasks, feedback, tool-use environments, simulators and verifiable tasks. State and para-state organisations hold exactly that kind of operational knowledge.
+
+A commons need not be public. It can have tiered access, with sensitive data and environments controlled. And we keep protected evaluation material separate from training resources, to avoid leakage.
+
+The return on the investment is reuse: many teams and many model families, including ones that aren't ours, benefit from the same assets.
+:::
+
+# Resilience requires capability beyond sovereign LLMs
+
+::: {.two-col left-width="50%" right-width="50%"}
+::: {}
+- **Specialist models:** biological, physical and other domain models alongside LLMs
+- **Tools and reusable skills:** maintained interfaces and tested workflows connecting models to data, simulations and operational systems
+- **Digital twins:** LLMs calling validated surrogates of physics-based simulations to support resilience planning
+- **Lasting capability:** the teams, assurance and maintenance that keep these systems dependable
+:::
+::: {}
+![](assets/stored/digital_twin.svg){.twin fig-alt="A cable-stayed bridge drawn as a solid silhouette on the left, becoming a colour-coded computational mesh on black on the right"}
+
+[Illustration: original, not a deployed system]{.source}
+:::
+:::
+
+::: {.notes}
+This broadens Stockwell's M2, specialist sovereign models, from derivatives of a shared language model to a portfolio of complete operational capabilities. The biological models and digital twins here are my extension, not examples from the roadmap.
+
+Specialist scientific models need not derive from an LLM: some tasks need distinct biological, physical or other model families.
+
+"Skills" means both reusable agent workflows and human engineering expertise.
+
+In a digital twin, the LLM can frame questions and coordinate tools; the validated scientific models supply the physical predictions. The LLM does not predict the physics. Surrogates give speed within a validated operating range; outside it, we need uncertainty estimates, out-of-range detection, and escalation to higher-fidelity simulation or expert review.
+
+A sovereign LLM does not make the whole workflow sovereign: tools, data, compute, software and operational dependencies all count, and all need maintaining.
+:::
+
+# Make model selection and assurance operational
+
+::: {.flow}
+[Requirements]{.flow-step} [Evidence and tests]{.flow-step} [Decision]{.flow-step .decision} [Monitoring]{.flow-step}
+:::
+
+[Repeat as models and dependencies change]{.flow-loop}
+
+- Turn M3 into an **executable assessment** of capability, control, cost and resilience
+- **Agents** gather evidence, run evaluations and identify dependencies; **people** remain accountable for decisions
+- Test **complete systems**: tools, data, permissions and fallback arrangements
+- Monitor through deployment; reassess as models and dependencies change
+
+::: {.notes}
+Stockwell's M3, the secure model-adoption framework, matches use cases to the right level of sovereign control, openness, assurance and resilience. I want to make it operational and increasingly computable.
+
+Agents can do much of the evidence gathering and testing that gives the framework its discriminating power. Research is needed on evidence quality, uncertainty, verification and the limits of automation. Not every judgement reduces to a score, and accountable people make the decisions.
+
+This connects to E1, lifecycle and agentic assurance. Safety is substantially disciplined engineering: supply-chain integrity, testing, permissions, monitoring, incident response and maintained systems. I heard Jensen Huang make a related point about engineering practice and AI safety in a panel conversation with Blaise Metreweli.
+
+Where the Turing both develops and evaluates systems, we need real separation and independent challenge between those teams, not independence claimed by default.
+:::
+
+# Deliver through a national partnership, with clear ownership
+
+::: {.matrix}
+
+| | Role | |
+|---|---|---|
+| **Turing** | Technical integration, shared engineering assets, evaluation, selected demonstrators | [Build]{.tag .build} |
+| **Government and operational partners** | Mission priorities, trusted data, adoption routes, accountable service ownership | [Own]{.tag .own} |
+| **Universities and research labs** | Scientific advances, specialist models, talent | [Partner]{.tag .partner} |
+| **Industry and international partners** | Compute, platforms, production expertise, shared base-model development | [Buy · Partner]{.tag .buy} |
+
+:::
+
+[Run the Institute itself in modern AI-enabled ways, with secure workflows and measurable improvements.]{.bottom-line}
+
+::: {.notes}
+Build, buy, partner, made explicit. The Turing builds selected shared assets and the integration capability. It buys or accesses commodity services. It partners for domain ownership, research, compute and international model development.
+
+What we would not do: duplicate general-purpose cloud infrastructure; attempt a UK-only frontier race; or accumulate prototypes without an operational owner and a maintenance plan.
+
+Every mission needs an accountable owner, acceptance criteria and delivery gates. The Turing can convene and integrate without owning every component.
+
+And the Institute should practise what it recommends: run itself in modern AI-enabled ways, with secure workflows and measured improvements. That is institutional change, and it is work I have led.
+:::
+
+# What I would do next, and what success would look like
+
+::: {.timeline}
+::: {.stage}
+[First 30 days]{.when}
+
+Capability and dependency **baseline**; confirm **decision rights**; select a small **mission portfolio**
+:::
+::: {.stage}
+[By 90 days]{.when}
+
+Agree **partners**, **compute access** and **evaluation baselines**; funded delivery plans with **stop-or-scale gates**
+:::
+::: {.stage}
+[Within 12 months]{.when}
+
+Initial capabilities **in partner use**; **reusable assets** established; **fallbacks tested**
+:::
+:::
+
+::: {.scorecard}
+[Measure]{.score-label} [Operational performance]{.score} [Reuse]{.score} [Engineering capability]{.score} [Cost]{.score} [Fewer critical dependencies]{.score}
+:::
+
+::: {.notes}
+This is a gated programme, not a promise to deliver every capability in a year.
+
+First thirty days: understand what we have and what we depend on, settle who decides what, and choose a small portfolio of missions with partners.
+
+By ninety days: partners, compute and evaluation baselines agreed, with funded plans that each have stop-or-scale gates.
+
+Within twelve months: initial capabilities in real partner use, reusable assets in place, and fallback arrangements actually tested.
+
+The portfolio is chosen from that initial evidence and the resources available; I'm not presupposing a budget or staffing allocation.
+
+Beyond the first year, success means partner adoption, durable engineering capacity, reusable national assets, and a demonstrated ability to maintain essential functions when dependencies fail.
+:::
