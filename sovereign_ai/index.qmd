@@ -11,7 +11,7 @@ format:
       theme: neutral
 ---
 
-# The Turing's role: turn sovereign AI ambition into national capability {.opening}
+# Turning sovereign AI ambition into national technical capability {.opening}
 
 ::: {.pillars}
 ::: {.pillar .p-eng}
@@ -26,8 +26,8 @@ format:
 :::
 
 - Stockwell's direction: **selective sovereignty**, **trusted partnerships**, **resilience through optionality**
-- Focus the Turing's resources on shared engineering capability, mission-specific assets and independent evaluation
-- Operate as national convener: shared purpose, multidisciplinary teams, accountable delivery
+- Focus the Turing's resources on shared engineering capability, mission-specific assets and independent assurance
+- Convene multi-institutional teams to shared purpose, but be accountable for delivery
 - Judge success by sustainable impact, and by who builds on our work
 
 [Starting point: S. Stockwell, *Delivering the UK's AI Future: A Sovereignty Roadmap for 2030*, CETaS, November 2026]{.source}
@@ -46,11 +46,11 @@ The Turing is a national, mission-led institute. Its work should combine researc
 ::: {.duo-col}
 [The weights]{.duo-head}
 
-**Assured access** to trustworthy models with verified provenance that meet operational requirements
+Trustworthy models meeting operational requirements
 
 [Measured by]{.duo-label} performance on the missions that need them and by sustainable assured provenance 
 
-[Scale]{.duo-label} broadly competitive base models need much greater resources
+[Scale]{.duo-label} Competitive base models need significant resources
 :::
 ::: {.duo-col}
 [The knowhow]{.duo-head}
@@ -59,7 +59,7 @@ The Turing is a national, mission-led institute. Its work should combine researc
 
 [Measured by]{.duo-label} capability retained, used, passed on and embedded in technical culture
 
-[Scale]{.duo-label} smaller training programmes can build substantial capability
+[Scale]{.duo-label} smaller training programmes can build resilient knowhow
 :::
 :::
 
@@ -77,37 +77,37 @@ Backing for those numbers, if asked. A 10B model trained on 15T tokens, as curre
 And usefulness is task-dependent. Not every useful sovereign model must be near the general-purpose frontier. The large-scale requirement is about broad competitiveness for demanding workloads, not every specialist application.
 :::
 
-# Collaborate on pre-training; concentrate UK effort on readying for use {.tight}
+# Collaborate on pre-training <br> concentrate UK effort on readying for use {.tight}
 
 ::: {.stack}
 ::: {.uk-row}
-[UK-controlled]{.layer-label}
+[Home-built]{.layer-label}
 
 ::: {.uk-cell}
 Sensitive data
 :::
 ::: {.uk-cell}
-Post-training
+Post-training suites
 :::
 ::: {.uk-cell}
-Evaluation
+Evaluation suites
 :::
 ::: {.uk-cell}
 Deployment
 :::
 ::: {.uk-cell .fallback}
-Domestic training expertise and credible fallbacks
+Domestic training expertise
 :::
 :::
 ::: {.shared-row}
-[Proposed: a trusted international coalition]{.layer-label}
+[A trusted international coalition]{.layer-label}
 
 **Competitive base-model pre-training**, with meaningful access to weights, training knowledge, provenance and governance
 :::
 :::
 
-- Pool the expensive, generic step with trusted partners; keep the sensitive, differentiating steps under UK control
-- Keep the ability to train at home, so partnership is a choice and not a dependency
+- Pool the expensive, generic step with trusted partners; keep the sensitive, differentiating steps under full control
+- Keep the ability to train at home, so partnership is a two-way door
 
 ::: {.notes}
 This is a deliberate refinement of Stockwell's shared UK base-model mission, M1: separate the economics and governance of pre-training from the opportunities in UK-controlled post-training.
@@ -126,7 +126,6 @@ And we keep domestic training expertise and fallback options, which links to the
 ::: {.two-col left-width="58%" right-width="42%"}
 ::: {}
 ::: {.scale-chart}
-[Training compute in Isambard-months · GPQA Diamond score]{.chart-title}
 
 ```{=html}
 <div class="bars" role="img" aria-label="Bar chart of reported training compute in nominal Isambard-months, with GPQA Diamond scores: Olmo 3 32B about 0.25, 53.9%; gpt-oss-120b 0.54, 67.2% at low reasoning effort; Apertus 70B about 1.5, 27.2%; DeepSeek V4 Pro about 2.1 (estimated), 92.8% at maximum reasoning effort; Llama 3.1 405B 7.9, 51.5%; a frontier closed model, GPT-6 Astra, estimated at about 140, range 70 to 290, drawn off the scale, GPQA 96.1% at maximum reasoning effort">
@@ -144,10 +143,9 @@ And we keep domestic training expertise and fallback options, which links to the
 :::
 :::
 ::: {}
-- Compare selected efforts in **Isambard-months**, with explicit assumptions
-- Distinguish a **capability-building run** from a **competitive base-model programme**
+- Training compute in "Isambard-months" with GPQA Diamond score
+- Distinguish a **capability-building run** from a **competitive programme**
 - Budget for experiments, failed runs, data preparation, evaluation and post-training
-- Secure compute access and delivery commitments **before** promising outcomes
 :::
 :::
 
@@ -213,17 +211,17 @@ What peak conversion does not capture:
 - Precision. DeepSeek-V3 trained mostly in FP8, which runs at twice the BF16 rate on Hopper, so DeepSeek-V3's 0.71 Isambard-months is a fair hardware allocation but understates its arithmetic in BF16 terms.
 - Scope. Parameter count is not training cost, and a final training run is not the whole programme cost.
 
-The point of the slide: be honest about scale. A capability-building run fits within a fraction of a national machine. A broadly competitive base model is a multi-month, whole-machine commitment before counting experiments, failed runs, data preparation, evaluation and post-training. So secure compute and delivery commitments before promising outcomes.
+The point of the slide: frontier-level capability requires collaboration. A capability-building run fits within a fraction of a national machine, and the UK can and should do that at home. A broadly competitive base model is a multi-month, whole-machine commitment before counting experiments, failed runs and post-training; and the frontier is about a hundred times beyond that. No single middle power closes that gap alone, so pre-training at that level is something we do with trusted partners. Securing compute is a continuing concern, but it is not the point here.
 :::
 
-# Make engineering knowhow a durable national asset
+# Make AI engineering knowhow a durable national asset
 
 ::: {.two-col left-width="58%" right-width="42%"}
 ::: {}
 - Build multidisciplinary teams spanning **research, research engineering, infrastructure** and **domain expertise**
 - Capture reproducible pipelines, operational knowledge and reusable tooling
-- Develop **senior technical leaders**; spread capability through joint delivery and secondments
-- Reward reliable delivery, reuse and adoption alongside research advances
+- Develop **senior technical staff**; spread capability through joint delivery and secondments
+- Reward reusable tools and techniques, rapid deployment, reliable operation and sustained adoption alongside research advances
 :::
 ::: {}
 ::: {.cycle}
@@ -251,34 +249,12 @@ Evidence that this is where the difficulty lies: at a SOFAIR meeting, Imanol Sch
 So the cycle: build systems, operate them for real, learn from operating them, and share what we learn through reusable pipelines, documentation, joint delivery and secondments. And reward that work in how we promote and recognise people, alongside research advances.
 :::
 
-# Build a UK post-training commons for resilience
+# Build a UK post-training commons
 
-::: {.two-col left-width="55%" right-width="45%"}
-::: {}
-- Assemble mission-relevant **tasks, datasets, feedback** and **evaluation cases** with public and industry partners
+- Assemble resilience-relevant **tasks, datasets, feedback** and **evaluation cases** with public and industry partners
 - Include **tool-use environments, simulators** and **verifiable tasks**, not only text
 - Establish provenance, access controls, stewardship and sustained maintenance
 - Let many teams and model families benefit from the same investment
-:::
-::: {}
-::: {.commons}
-::: {.commons-pool}
-[The commons]{.layer-label}
-
-::: {.chips}
-[Data]{.chip} [Tasks]{.chip} [Environments]{.chip} [Evaluations]{.chip}
-:::
-
-[Tiered access · protected evaluation sets]{.commons-note}
-:::
-::: {.commons-flow}
-:::
-::: {.chips .uses}
-[Mission model A]{.chip .use} [Specialist model]{.chip .use} [Partner's agent]{.chip .use} [Assurance tests]{.chip .use}
-:::
-:::
-:::
-:::
 
 ::: {.notes}
 David Hall of Open Athena observed, at the same SOFAIR meeting, that there is no post-training commons. I take that as a motivating observation rather than a claim that nothing relevant exists anywhere, but the gap is real.
@@ -300,14 +276,13 @@ A commons need not be public. It can have tiered access, with sensitive data and
 The return on the investment is reuse: many teams and many model families, including ones that aren't ours, benefit from the same assets.
 :::
 
-# Resilience requires capability beyond sovereign LLMs
+# Resilience requires AI capability beyond sovereign LLMs
 
 ::: {.two-col left-width="50%" right-width="50%"}
 ::: {}
 - **Specialist models:** biological, physical and other domain models alongside LLMs
-- **Tools and reusable skills:** maintained interfaces and tested workflows connecting models to data, simulations and operational systems
+- **Tools and model skills:** maintained interfaces and tested workflows connecting models to data, simulations and operational systems
 - **Digital twins:** LLMs calling (validated surrogates of) physics-based simulations to support resilience planning
-- **Lasting capability:** the teams, assurance and maintenance that keep these systems dependable
 :::
 ::: {}
 ![](assets/stored/digital_twin.svg){.twin fig-alt="A cable-stayed bridge drawn as a solid silhouette on the left, becoming a colour-coded computational mesh on black on the right"}
@@ -331,22 +306,22 @@ A sovereign LLM does not make the whole workflow sovereign: tools, data, compute
 # Make model selection and assurance operational {.tight}
 
 ::: {.flow}
-[Requirements]{.flow-step} [Evidence and tests]{.flow-step} [Decision]{.flow-step .decision} [Monitoring]{.flow-step}
+[Requirements]{.flow-step} [Tests]{.flow-step} [Decision]{.flow-step} [Monitoring]{.flow-step}
 :::
 
-[Repeat as models and dependencies change]{.flow-loop}
+[Loop as models and dependencies change]{.flow-loop}
 
-- Turn M3 into an **executable assessment** of capability, control, cost and resilience
-- **Agents** gather evidence, run evaluations and identify dependencies; **people** remain accountable for decisions
+- Create an automated **executable assessment** of capability, control, cost and resilience
+- **Agents** gather evidence, run evaluations and identify dependencies, with meaningful human oversight
 - Test **complete systems**: tools, data, permissions and fallback arrangements
-- Monitor through deployment; reassess as models and dependencies change
-
-[Run the Institute itself in modern AI-enabled ways, with secure workflows and measurable improvements.]{.bottom-line}
+- Continuously monitor and reassess as models and dependencies change
 
 ::: {.notes}
 Stockwell's M3, the secure model-adoption framework, matches use cases to the right level of sovereign control, openness, assurance and resilience. I want to make it operational and increasingly computable.
 
-Agents can do much of the evidence gathering and testing that gives the framework its discriminating power. Research is needed on evidence quality, uncertainty, verification and the limits of automation. Not every judgement reduces to a score, and accountable people make the decisions.
+Agents can do much of the evidence gathering and testing that gives the framework its discriminating power. Research is needed on evidence quality, uncertainty, verification and the limits of automation. Not every judgement reduces to a score.
+
+On the human role, I say "meaningful oversight" deliberately, not "human in the loop" or "accountable people decide". Accountability is poorly defined in practice, and a human in the loop easily becomes false accountability: someone clicking "yes, yes, yes, yes" on an agent's recommendations. Meaningful oversight can be defined and checked: the people overseeing have the evidence in a form they can understand, the expertise and time to challenge it, the authority to refuse or stop, and a record showing that they did.
 
 This connects to E1, lifecycle and agentic assurance. Safety is substantially disciplined engineering: supply-chain integrity, testing, permissions, monitoring, incident response and maintained systems. I heard Jensen Huang make a related point about engineering practice and AI safety in a panel conversation with Blaise Metreweli.
 
@@ -357,14 +332,16 @@ Where the Turing both develops and evaluates systems, we need real separation an
 
 ::: {.matrix}
 
-| | Role | |
-|---|---|---|
-| **Turing** | Technical integration, shared engineering assets, evaluation, selected demonstrators | [Build]{.tag .build} |
-| **Government and operational partners** | Mission priorities, trusted data, adoption routes, accountable service ownership | [Own]{.tag .own} |
-| **Universities and research labs** | Scientific advances, specialist models, talent | [Partner]{.tag .partner} |
-| **Industry and international partners** | Compute, platforms, production expertise, shared base-model development | [Buy · Partner]{.tag .buy} |
+| | Role |
+|-----|----------|
+| **Turing** | Trusted convener, shared assets, maintenance accountability, evaluation and assurance |
+| **Government and operational partners** | Mission priorities, trusted data, adoption routes, accountable service ownership |
+| **Universities and research labs** | Research advances, specialist models, talent,  evidence from utilisation  |
+| **Commercial, charitable and international partners** | Compute, platforms, production expertise, shared base-model development |
 
 :::
+
+[Run the Institute itself in AI-enabled ways, with secure workflows and measurable improvements.]{.bottom-line}
 
 
 
