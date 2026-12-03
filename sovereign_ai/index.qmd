@@ -129,18 +129,18 @@ And we keep domestic training expertise and fallback options, which links to the
 [Training compute in Isambard-months · GPQA Diamond score]{.chart-title}
 
 ```{=html}
-<div class="bars" role="img" aria-label="Bar chart of reported training compute in nominal Isambard-months, with GPQA Diamond scores: Olmo 3 32B about 0.25, 53.9%; gpt-oss-120b 0.54, 67.2% at low reasoning effort; DeepSeek-V3 0.71, 55.7%; Apertus 70B about 1.5, 27.2%; Llama 3.1 405B 7.9, 51.5%; a frontier closed model, GPT-6 Astra, estimated at about 140, range 70 to 290, drawn off the scale, GPQA 96.1% at maximum reasoning effort">
+<div class="bars" role="img" aria-label="Bar chart of reported training compute in nominal Isambard-months, with GPQA Diamond scores: Olmo 3 32B about 0.25, 53.9%; gpt-oss-120b 0.54, 67.2% at low reasoning effort; Apertus 70B about 1.5, 27.2%; DeepSeek V4 Pro about 2.1 (estimated), 92.8% at maximum reasoning effort; Llama 3.1 405B 7.9, 51.5%; a frontier closed model, GPT-6 Astra, estimated at about 140, range 70 to 290, drawn off the scale, GPQA 96.1% at maximum reasoning effort">
   <div class="bar-row bar-head"><div class="bar-name"></div><div class="bar-track"></div><span class="bar-score">GPQA</span></div>
   <div class="bar-row"><div class="bar-name">Olmo 3 32B<small>32B dense · derived</small></div><div class="bar-track"><div class="bar" style="width:2.3%"></div><span class="bar-val">≈0.25</span></div><span class="bar-score">53.9%</span></div>
   <div class="bar-row"><div class="bar-name">gpt-oss-120b<small>117B MoE · 5B active</small></div><div class="bar-track"><div class="bar" style="width:4.9%"></div><span class="bar-val">0.54</span></div><span class="bar-score">67.2%*</span></div>
-  <div class="bar-row"><div class="bar-name">DeepSeek-V3<small>671B MoE · 37B active</small></div><div class="bar-track"><div class="bar" style="width:6.5%"></div><span class="bar-val">0.71</span></div><span class="bar-score">55.7%</span></div>
   <div class="bar-row like"><div class="bar-name">Apertus 70B<small>70B dense · GH200</small></div><div class="bar-track"><div class="bar" style="width:13.6%"></div><span class="bar-val">≈1.5</span></div><span class="bar-score">27.2%</span></div>
+  <div class="bar-row"><div class="bar-name">DeepSeek V4 Pro<small>1.6T MoE · 49B active</small></div><div class="bar-track"><div class="bar" style="width:19.1%"></div><span class="bar-val">≈2.1</span></div><span class="bar-score">92.8%†</span></div>
   <div class="bar-row"><div class="bar-name">Llama 3.1 405B<small>405B dense</small></div><div class="bar-track"><div class="bar" style="width:71.8%"></div><span class="bar-val">7.9</span></div><span class="bar-score">51.5%</span></div>
   <div class="bar-row frontier"><div class="bar-name">Frontier closed<small>GPT-6 Astra · 70–290</small></div><div class="bar-track"><div class="bar" style="flex:1"></div><span class="bar-val">≈140</span></div><span class="bar-score">96.1%†</span></div>
 </div>
 ```
 
-[Final runs, GPU-hours at dense BF16 peak (Hopper = 1, GB200 ≈ 2.5). Frontier bar off scale: Epoch AI estimate on ≥100k GB200. GPQA: 25% is chance; instruct variants. *Reasoning model, low effort. †Maximum reasoning effort.]{.chart-note}
+[Final runs, GPU-hours at dense BF16 peak (Hopper = 1, GB200 ≈ 2.5). DeepSeek V4 Pro and frontier: Epoch AI estimates; frontier bar off scale. GPQA: 25% is chance; instruct variants. *Reasoning model, low effort. †Maximum reasoning effort.]{.chart-note}
 :::
 :::
 ::: {}
@@ -151,7 +151,7 @@ And we keep domestic training expertise and fallback options, which links to the
 :::
 :::
 
-[1 Isambard-month = 5,448 GH200 × 30 days at dense BF16 peak. Sources: Bristol (Isambard-AI); Apertus arXiv:2509.14233; Llama 3.1 model card; DeepSeek-V3 arXiv:2412.19437; Olmo 3 arXiv:2512.13961; gpt-oss arXiv:2508.10925; Epoch AI; scores: Artificial Analysis, December 2026]{.source}
+[1 Isambard-month = 5,448 GH200 × 30 days at dense BF16 peak. Sources: Bristol (Isambard-AI); Apertus arXiv:2509.14233; Llama 3.1 model card; Olmo 3 arXiv:2512.13961; gpt-oss arXiv:2508.10925; Epoch AI; scores: Artificial Analysis, December 2026]{.source}
 
 ::: {.notes}
 Figures, with sources:
@@ -159,7 +159,8 @@ Figures, with sources:
 - Isambard-AI: 5,448 GH200 across phases 1 and 2 (University of Bristol, "Lifting the lid on Isambard-AI"). One nominal Isambard-month = 5,448 x 720 h = 3,922,560 GH200 GPU-hours.
 - Apertus 70B: "around 6 million GPU hours" for the main run on GH200, noted by the authors as an underestimate; 15T tokens on 4,096 GPUs (Apertus technical report, arXiv:2509.14233; the engineering paper arXiv:2604.12973 says over 6 million GPU-hours over roughly three months). About 1.5 Isambard-months, on the same chips as Isambard-AI.
 - Llama 3.1 405B: 30.84M H100 GPU-hours (Meta model card); 39.3M across the 8B, 70B and 405B. The card does not say whether post-training is included.
-- DeepSeek-V3: 2.788M H800 GPU-hours in total, of which 2.664M pre-training (arXiv:2412.19437, Table 1). Excludes prior research and ablations. H800 has reduced interconnect bandwidth.
+- DeepSeek V4 Pro (April 2026; the 0813 release adds agent-focused post-training): no GPU-hours published. Epoch AI estimates 9.7 x 10^24 FLOP of pre-training, "likely": 6 x 49B active parameters x 33T tokens. Converted using DeepSeek-V3's own disclosed ratio (3.3 x 10^24 FLOP in 0.71 Isambard-months, about 4.65 x 10^24 FLOP per Isambard-month, roughly a third of BF16 peak): about 2.1 Isambard-months.
+- DeepSeek-V3 (December 2024), its predecessor and no longer on the chart: 2.788M H800 GPU-hours in total, of which 2.664M pre-training (arXiv:2412.19437, Table 1), about 0.71 Isambard-months. Excludes prior research and ablations. It is the best-documented case: DeepSeek published exact hours, which its successors have not.
 - gpt-oss-120b: "The training run for gpt-oss-120b required 2.1 million H100-hours to complete" (model card, arXiv:2508.10925, under pre-training; the card does not say whether post-training is included). About 0.54 Isambard-months.
 - Frontier closed: Epoch AI estimates GPT-6 Astra (September 2026) at 9.4 x 10^26 FLOP, "likely", range about 5 x 10^26 to 2 x 10^27: at least 100,000 GB200 for about 90 days at 25% FP8 utilisation. It is the largest run Epoch estimates. Converted by hardware: 100,000 x 2,160 h = 216M GB200-hours, x about 2.5 (GB200 dense BF16 peak relative to Hopper) = about 550M Hopper-equivalent hours, so about 140 Isambard-months. Epoch's range gives about 70 to 290. For scale: GPT-4 (2023) was about 57M A100-hours, about 4.6 Isambard-months, less than Llama 3.1 405B. Epoch has no estimates for recent Gemini or Claude models; the latest are Gemini 1.0 Ultra (5 x 10^25) and Claude 3.7 Sonnet (3.4 x 10^25). Grok 3 was about 3.5 x 10^26 on 80,000 H100s.
 - Olmo 3 32B: derived, not stated: 512 H100 for 9.5 days plus 1,024 for 35 days, about 0.98M GPU-hours of pre-training (arXiv:2512.13961, section 2.4).
@@ -167,19 +168,21 @@ Figures, with sources:
 Model structure, because parameter count alone misleads:
 
 - Llama 3.1 405B: dense transformer, every parameter used for every token. 126 layers, grouped-query attention, 128K context, about 15.6T training tokens. Simple and very expensive: the brute-force end of the chart.
-- DeepSeek-V3: mixture-of-experts. 671B parameters in total, but only 37B active per token: each layer routes a token to 8 of 256 specialist experts, plus one shared expert. Multi-head latent attention compresses the attention cache; multi-token prediction adds training signal; load balancing without the usual auxiliary loss. 14.8T tokens, mostly in FP8. Its training cost scales with the 37B active, not the 671B, which is why it is so cheap for its quality.
+- DeepSeek V4 Pro: mixture-of-experts, 1.6T parameters in total, 49B active per token, 33T training tokens. Open weights. A reasoning model.
+- DeepSeek-V3, for the history: mixture-of-experts. 671B parameters in total, but only 37B active per token: each layer routes a token to 8 of 256 specialist experts, plus one shared expert. Multi-head latent attention compresses the attention cache; multi-token prediction adds training signal; load balancing without the usual auxiliary loss. 14.8T tokens, mostly in FP8. Its training cost scales with the 37B active, not the 671B, which is why it is so cheap for its quality.
 - Apertus 70B: dense transformer, 15T tokens across over 1,800 languages, about 40% non-English. Trained only on data whose owners had not opted out of crawling, applied retroactively, with a "Goldfish" loss to limit verbatim memorisation. New activation function (xIELU) and optimiser (AdEMAMix). Fully open: weights, data recipe, code and checkpoints.
 - gpt-oss-120b: mixture-of-experts, 116.8B parameters in total, 5.1B active per token: 36 layers, each with 128 experts of which 4 are used per token. 128K context. Expert weights quantised to 4-bit (MXFP4) after training, so it runs on one 80GB GPU. Training tokens undisclosed ("trillions"). A reasoning model, post-trained like OpenAI's o-series.
 - Frontier closed models: architecture undisclosed. Assumed to be mixture-of-experts at very large scale, trained in FP8 or lower on Blackwell-generation clusters, with heavy reinforcement learning after pre-training.
 - Olmo 3 32B: dense transformer, about 6T pre-training tokens, then mid-training and long-context stages. Also fully open, with data and checkpoints, from Ai2.
 
-The scores: GPQA Diamond is graduate-level multiple-choice science, so 25% is chance. From Artificial Analysis's model pages, all non-reasoning instruct variants: Llama 3.1 405B 51.5%, DeepSeek-V3 (December 2024) 55.7%, Apertus 70B 27.2%, Olmo 3.1 32B Instruct 53.9%. Reasoning models score higher: Olmo 3 32B Think 61.0%; gpt-oss-120b 67.2% at low reasoning effort, 78.2% at high, which is why its bar is starred. GPT-6 Astra scores 96.1% at its maximum reasoning effort, the only setting Artificial Analysis reports GPQA for; there is no non-reasoning variant, so it is not like for like with the instruct models, but the gap is real: the frontier has all but saturated this benchmark. Artificial Analysis no longer gives these older models an overall Intelligence Index score on its current version (v5), so I use a single benchmark that all four share.
+The scores: GPQA Diamond is graduate-level multiple-choice science, so 25% is chance. From Artificial Analysis's model pages, non-reasoning instruct variants: Llama 3.1 405B 51.5%, DeepSeek-V3 (December 2024, no longer on the chart) 55.7%, Apertus 70B 27.2%, Olmo 3.1 32B Instruct 53.9%. Reasoning models score higher: Olmo 3 32B Think 61.0%; gpt-oss-120b 67.2% at low reasoning effort, 78.2% at high, which is why its bar is starred. DeepSeek V4 Pro (0813 release) scores 92.8% at maximum reasoning effort, marked with a dagger like GPT-6 Astra. GPT-6 Astra scores 96.1% at its maximum reasoning effort, the only setting Artificial Analysis reports GPQA for; there is no non-reasoning variant, so it is not like for like with the instruct models, but the gap is real: the frontier has all but saturated this benchmark. Artificial Analysis no longer gives these older models an overall Intelligence Index score on its current version (v5), so I use a single benchmark that all four share.
 
 How to read it:
 
 - The frontier is two orders of magnitude beyond the open runs: one frontier run is about 140 Isambard-months, over a decade of the whole machine. The UK cannot and should not match that alone; that is the case for collaborating on pre-training.
-- Compute does not buy quality on its own. DeepSeek-V3 beats Llama 3.1 405B on a tenth of the compute, through architecture (mixture-of-experts) and engineering. Olmo 3 32B matches both on far less, partly from two years' better data and post-training.
-- Apertus is the cautionary case: about twice DeepSeek's compute, near-chance GPQA. Its choices — strict data consent, very broad multilinguality, a first large run by a new team, lighter post-training — cost benchmark quality. They were deliberate and valuable, and the team learned an enormous amount; but it shows that a national effort's first run should be judged as capability building, not a competitive model.
+- The open frontier is close behind on capability at a fraction of the compute. DeepSeek V4 Pro, with open weights, scores 92.8% against GPT-6 Astra's 96.1%, on about 2 Isambard-months against about 140: roughly a seventieth. Caveats: GPQA is near saturation, so it flatters the gap closing; and following a frontier is cheaper than leading it.
+- Compute does not buy quality on its own. DeepSeek-V3, V4's predecessor, beat Llama 3.1 405B on a tenth of the compute, through architecture (mixture-of-experts) and engineering. Olmo 3 32B matches both on far less, partly from two years' better data and post-training.
+- Apertus is the cautionary case: about twice DeepSeek-V3's compute, and close to DeepSeek V4 Pro's, near-chance GPQA. Its choices — strict data consent, very broad multilinguality, a first large run by a new team, lighter post-training — cost benchmark quality. They were deliberate and valuable, and the team learned an enormous amount; but it shows that a national effort's first run should be judged as capability building, not a competitive model.
 - Caveats: one benchmark; scores are for post-trained models while compute is pre-training; the models are from different years; and benchmarks can be gamed.
 
 The unit: one Isambard-month is the whole machine for thirty days, 5,448 GH200 x 720 hours, about 3.9 million GH200 GPU-hours, or about 1.4 x 10^25 FLOPs at dense BF16 peak. Hours on other accelerators convert at their dense BF16 peak relative to the GH200's Hopper GPU (989 TFLOP/s): A100 312 TFLOP/s, so about 0.32 of a GH200-hour; H100 and H800, 989, so exactly 1; B200, 2.25 PFLOP/s, so about 2.3. Rubin would be higher still, but I haven't verified its BF16 figure. That is what makes Ampere, Hopper, Blackwell and Rubin allocations comparable.
@@ -188,8 +191,8 @@ In cash, at Isambard's notional cost of about £4.75M per Isambard-month (the £
 
 - Olmo 3 32B: about £1.2M
 - gpt-oss-120b: about £2.5M
-- DeepSeek-V3: about £3.4M. DeepSeek's own figure, $5.6M, priced H800 rental at $2 an hour, so the two agree.
 - Apertus 70B: about £7M
+- DeepSeek V4 Pro: about £10M (estimated). For reference, DeepSeek-V3 was about £3.4M; DeepSeek's own figure, $5.6M, priced H800 rental at $2 an hour, so the two agree.
 - Llama 3.1 405B: about £37M
 - Frontier closed (GPT-6 Astra): about £670M, range about £330M to £1.4bn. Notional only: a 100,000-GB200 cluster is a different class of machine from Isambard, and costs more to build.
 
@@ -207,7 +210,7 @@ What peak conversion does not capture:
 
 - Utilisation. A run achieves a fraction of peak, set by interconnect, memory, parallelism and software maturity. Apertus 70B's 6.74 x 10^24 FLOPs over about 6M GH200-hours implies about 32% of BF16 peak on the main run; lower once overheads are counted. Plan national runs at 20-30%, not the optimistic 40%.
 - Interconnect. The H800 matches the H100's arithmetic but has cut-down NVLink, so the same hours were harder to use well.
-- Precision. DeepSeek-V3 trained mostly in FP8, which runs at twice the BF16 rate on Hopper, so its 0.71 Isambard-months is a fair hardware allocation but understates its arithmetic in BF16 terms.
+- Precision. DeepSeek-V3 trained mostly in FP8, which runs at twice the BF16 rate on Hopper, so DeepSeek-V3's 0.71 Isambard-months is a fair hardware allocation but understates its arithmetic in BF16 terms.
 - Scope. Parameter count is not training cost, and a final training run is not the whole programme cost.
 
 The point of the slide: be honest about scale. A capability-building run fits within a fraction of a national machine. A broadly competitive base model is a multi-month, whole-machine commitment before counting experiments, failed runs, data preparation, evaluation and post-training. So secure compute and delivery commitments before promising outcomes.
