@@ -328,6 +328,47 @@ This connects to E1, lifecycle and agentic assurance. Safety is substantially di
 Where the Turing both develops and evaluates systems, we need real separation and independent challenge between those teams, not independence claimed by default.
 :::
 
+# Maintain stakeholder confidence through governance and risk management {.tight}
+
+::: {.two-col left-width="42%" right-width="58%"}
+::: {.gov}
+[Governance]{.layer-label}
+
+- Every capability component has a named accountable owner
+- Ensure independent evaluation and challenge, including critical stakeholders and aligned peers
+- Proceed in stages with stop-or-scale gates
+- Track points of failure and lessons learned, and feed them back into the programme
+:::
+::: {.risks}
+[Risks and mitigations]{.layer-label}
+
+| Risk | Mitigation |
+|-----|-------|
+| **Drift** | Accountable ownership and regular reconsideration of competitive position |
+| **Fragility** | Automation, monitoring, fallback. Team capability and T-shaped skills |
+| **Buy-in loss**  | Active assessment, readiness for pivot |
+| **Ambition-resource misalignment** | Staged commitments; culture of candour |
+:::
+:::
+
+::: {.notes}
+I have not proposed a detailed governance structure; that should be designed with government and partners. The point of governance here is stakeholder confidence: government, partners and the public need to keep believing in the programme through the setbacks any ambitious programme will have. A few mechanisms earn that.
+
+- Owners: every capability component, not just every mission, has a named owner, responsible for keeping it working and worth having. No component without someone who will run and maintain it.
+- Independent evaluation and challenge: not only an internal evaluation team, but critical stakeholders who will say what is not working, and aligned peers, such as partner institutes abroad, who understand the work well enough to challenge it.
+- Stages: proceed in stages with stop-or-scale gates, so we can stop things as well as start them, and stopping is treated as a decision, not a failure.
+- Learning: track points of failure and lessons learned, and feed them back into the programme, so the same mistake is not paid for twice.
+
+The risks I would watch most closely:
+
+- Drift. Programmes slowly lose their edge: a capability that was distinctive two years ago becomes ordinary, while the work carries on by momentum. Mitigation: owners who are responsible for the component's value, not just its upkeep, and regular reconsideration of our competitive position: is this still worth the Turing doing, or should we now buy it or stop?
+- Fragility. Systems that work in a demonstration fail in operation, or depend on one or two people. Mitigation: automation, monitoring and tested fallbacks for the systems; and for the team, broad capability and T-shaped skills, so no component depends on a single person's knowledge.
+- Buy-in loss. Stakeholder confidence can go quickly: a visible failure, a change of government priority, or an urgent, unexpected challenge that the programme was not set up for. Mitigation: actively assess where confidence stands and what threatens it, and be ready to pivot rather than defend a plan that no longer fits.
+- Ambition-resource misalignment. The most common failure: promising more than the funding, compute and people can deliver. Mitigation: staged commitments, and a culture of candour, where teams can say early that the resources do not match the ambition, and are thanked rather than blamed for it.
+
+Technical risks to the models themselves, such as poisoning and supply-chain compromise, are covered by provenance and continuous assurance, on the pre-training and assurance slides.
+:::
+
 # Deliver through partnership
 
 ::: {.matrix}
