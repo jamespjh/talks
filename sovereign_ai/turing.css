@@ -323,7 +323,8 @@
 .reveal .cycle-step.c1 { left: 50%; top: 0; border-bottom: 0.2em solid var(--turing-teal); }
 .reveal .cycle-step.c2 { left: 100%; top: 50%; border-bottom: 0.2em solid var(--turing-yellow); }
 .reveal .cycle-step.c3 { left: 50%; top: 100%; border-bottom: 0.2em solid var(--turing-pink); }
-.reveal .cycle-step.c4 { left: 0; top: 50%; border-bottom: 0.2em solid var(--turing-cyan); }
+/* Share faces outward: inverted, so it is not confused with Build's teal */
+.reveal .cycle-step.c4 { left: 0; top: 50%; background: var(--turing-white); color: var(--turing-black); border: 0.2em solid var(--turing-black); }
 
 /* Slide 7: the image */
 .reveal img.twin {

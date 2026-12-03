@@ -77,7 +77,7 @@ Backing for those numbers, if asked. A 10B model trained on 15T tokens, as curre
 And usefulness is task-dependent. Not every useful sovereign model must be near the general-purpose frontier. The large-scale requirement is about broad competitiveness for demanding workloads, not every specialist application.
 :::
 
-# Collaborate on pre-training. <br> Concentrate UK effort on readying for use {.tight}
+# Collaborate on pre-training <br> and concentrate UK effort on readying for use {.tight}
 
 ::: {.stack}
 ::: {.uk-row}
@@ -221,7 +221,7 @@ The point of the slide: frontier-level capability requires collaboration. A capa
 - Build multidisciplinary teams spanning **research, research engineering, infrastructure** and **domain expertise**
 - Capture reproducible pipelines, operational knowledge and reusable tooling
 - Develop **senior technical staff**; spread capability through joint delivery and secondments
-- Reward reusable tools and techniques, rapid deployment, reliable operation and sustained adoption alongside research advances
+- Make reusable tools, rapid deployment, reliable operation and sustained adoption count for **promotion and recognition**, alongside research advances
 :::
 ::: {}
 ::: {.cycle}
@@ -246,7 +246,7 @@ My institutional judgement, from many years building research engineering in a u
 
 Evidence that this is where the difficulty lies: at a SOFAIR meeting, Imanol Schlag described the Apertus effort as roughly "80% engineering" (personal communication, from his talk). The Apertus technical report is the published account: arxiv.org/abs/2604.12973.
 
-So the cycle: build systems, operate them for real, learn from operating them, and share what we learn through reusable pipelines, documentation, joint delivery and secondments. And reward that work in how we promote and recognise people, alongside research advances.
+So the cycle: build systems, operate them for real, learn from operating them, and share what we learn through reusable pipelines, documentation, joint delivery and secondments. And reward that work where it counts: in promotion criteria, career paths and recognition, alongside research advances.
 :::
 
 # Build a UK post-training commons
@@ -347,7 +347,7 @@ Where the Turing both develops and evaluates systems, we need real separation an
 | Risk | Mitigation |
 |-----|-------|
 | **Drift** | Accountable ownership and regular reconsideration of competitive position |
-| **Fragility** | Automation, monitoring, fallback. Team capability and T-shaped skills |
+| **Fragility** | Automation, monitoring, fallback; team capability and T-shaped skills |
 | **Buy-in loss**  | Active assessment, readiness for pivot |
 | **Ambition-resource misalignment** | Staged commitments; culture of candour |
 :::
@@ -377,24 +377,28 @@ Technical risks to the models themselves, such as poisoning and supply-chain com
 
 | | Role |
 |-----|----------|
-| **Turing** | Trusted convener, shared assets, maintenance accountability, evaluation and assurance |
+| **Turing** | In-house, mission-led R&D and engineering teams; shared assets and their upkeep; evaluation and assurance; trusted convener |
 | **Government and operational partners** | Mission priorities, trusted data, adoption routes, accountable service ownership |
-| **Universities and research labs** | Research advances, specialist models, talent, evidence from utilisation |
+| **Universities and other labs** | Radical research ideas, specialist models, talent, evidence from utilisation |
 | **Commercial, charitable and international partners** | Compute, platforms, production expertise, shared base-model development |
 
 :::
 
-[Run the Institute itself in AI-enabled ways, with secure workflows and measurable improvements.]{.bottom-line}
+[The Turing's distinctive expertise is collaborative: multidisciplinary teams delivering for collective purpose]{.bottom-line}
+
+- Run the Institute itself in AI-enabled ways, with secure workflows and measurable improvements
 
 
 
 ::: {.notes}
+The Turing is not only a convener of expertise held elsewhere: it is a centre of expertise in its own right. What distinguishes it from universities is the kind of expertise. Universities excel at investigator-led research, and much of the radical innovation will come from them. The Turing's strength is collaborative: large, multidisciplinary teams of researchers, research engineers and domain experts, working in house on shared missions, and delivering systems that no single research group could build or maintain. It innovates too, in the integration, engineering and operation of those systems.
+
 The table carries the build, buy and partner choices. The Turing builds selected shared assets and the integration capability. It buys or accesses commodity services. It partners for domain ownership, research, compute and international model development.
 
 What we would not do: duplicate general-purpose cloud infrastructure; attempt a UK-only frontier race; or accumulate prototypes without an operational owner and a maintenance plan.
 
 Every mission needs a named owner, acceptance criteria and delivery gates. The Turing can convene and integrate without owning every component.
 
-And the Institute should practise what it recommends: run itself in modern AI-enabled ways, with secure workflows and measured improvements. That is institutional change, and it is work I have led.
+Finally, the Institute should practise what it recommends: run itself in modern AI-enabled ways, with secure workflows and measured improvements. That is institutional change, and it is work I have led.
 :::
 
